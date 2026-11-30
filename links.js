@@ -27,13 +27,64 @@
 
 var BIBI_LINKS = [
   {
+    id: 127,
+    title: "Exploding Kittens: El Juego de Mesa, 2 a 6 Jugadores",
+    platform: "amazon",
+    category: "ninos",
+    url: "https://link.amazon/B0frLqjvA",
+    image: "https://m.media-amazon.com/images/I/81jdMMWy7zL._AC_SL1500_.jpg",
+    price: "COP $43.549",
+    originalPrice: "COP $87.203",
+    badge: "🔥 50% OFF",
+    coupon: "",
+    shipping: "gratis",
+    highlight: false,
+    featured: false,
+    active: true,
+    date: "2026-11-30"
+  },
+  {
+    id: 126,
+    title: "7 Wonders Nueva Edición — Juego de Mesa Asmodee",
+    platform: "amazon",
+    category: "ninos",
+    url: "https://link.amazon/B0auR7fyG",
+    image: "https://m.media-amazon.com/images/I/81DF9OaRQiL._AC_SL1500_.jpg",
+    price: "COP $178.767",
+    originalPrice: "COP $209.335",
+    badge: "🏷️ 15% OFF",
+    coupon: "",
+    shipping: "gratis",
+    highlight: false,
+    featured: false,
+    active: true,
+    date: "2026-11-30"
+  },
+  {
+    id: 125,
+    title: "Clash of Clans: The Epic Raid — Juego de Mesa",
+    platform: "amazon",
+    category: "ninos",
+    url: "https://link.amazon/B0dDVpQAI",
+    image: "https://m.media-amazon.com/images/I/81+52zrMBnL._AC_SL1500_.jpg",
+    price: "COP $165.716",
+    originalPrice: "COP $296.573",
+    badge: "🔥 44% OFF",
+    coupon: "",
+    shipping: "COP $72.372",
+    highlight: false,
+    featured: false,
+    active: true,
+    date: "2026-11-30"
+  },
+  {
     id: 124,
     title: "Mintakawa Almohadillas Impermeables para Arenero Automático (x2)",
     platform: "amazon",
     category: "mascotas",
-    url: "https://link.amazon/B023PjOqz",
+    url: "https://link.amazon/B08ALYPTj",
     image: "https://m.media-amazon.com/images/I/71EidBkmMhL._AC_SL1500_.jpg",
-    price: "COP $104.935",
+    price: "COP $104.650",
     originalPrice: "",
     badge: "⭐ 4.4 · 300+ comprados",
     coupon: "",
@@ -41,7 +92,7 @@ var BIBI_LINKS = [
     highlight: false,
     featured: false,
     active: true,
-    date: "2026-11-23"
+    date: "2026-11-30"
   },
   {
     id: 123,
@@ -1400,6 +1451,7 @@ var BIBI_LINKS = [
     active: true,
     date: "2026-10-05"
   },
+  // Desactivado 2026-11-30: sin precio de Amazon (solo "Ver todas las opciones")
   {
     id: 45,
     title: "Juego de Cartas Beat The Heat — Fiesta Familiar",
@@ -1414,7 +1466,7 @@ var BIBI_LINKS = [
     shipping: "gratis",
     highlight: false,
     featured: false,
-    active: true,
+    active: false,
     date: "2026-11-23"
   },
   // Desactivado 2026-10-05: limpieza del catálogo (solo quedan los productos principales)
