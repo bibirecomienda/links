@@ -27,6 +27,23 @@
 
 var BIBI_LINKS = [
   {
+    id: 143,
+    title: "Shampoo Garnier Fructis Hair Food Aguacate 300 ml",
+    platform: "mercadolibre",
+    category: "belleza",
+    url: "https://meli.la/1Ro5HqS",
+    image: "https://http2.mlstatic.com/D_NQ_NP_615462-MLA99399032766_112025-O.webp",
+    price: "COP $25.200",
+    originalPrice: "COP $33.990",
+    badge: "🏷️ 25% OFF",
+    coupon: "",
+    shipping: "gratis",
+    highlight: false,
+    featured: false,
+    active: true,
+    date: "2026-12-04"
+  },
+  {
     id: 142,
     title: "Maíz Cat Arena Ecológica para Gatos 10 kg, Inhibe Olores",
     platform: "mercadolibre",
