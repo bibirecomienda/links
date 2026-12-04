@@ -27,6 +27,40 @@
 
 var BIBI_LINKS = [
   {
+    id: 136,
+    title: "Televisor LG 55\" QNED Mini LED 4K Smart TV con IA",
+    platform: "mercadolibre",
+    category: "tecnologia",
+    url: "https://meli.la/2v4FgKi",
+    image: "https://http2.mlstatic.com/D_NQ_NP_700049-MCO116949243994_092026-O.webp",
+    price: "COP $1.869.900",
+    originalPrice: "COP $3.699.900",
+    badge: "🔥 49% OFF · 12 cuotas sin interés",
+    coupon: "Marca el cupón en Mercado Libre y queda en COP $1.869.900 (sin cupón, COP $1.899.900) · 12 cuotas de COP $158.325 sin interés",
+    shipping: "gratis",
+    highlight: false,
+    featured: false,
+    active: true,
+    date: "2026-12-04"
+  },
+  {
+    id: 135,
+    title: "Aspiradora Trapeadora Inalámbrica 3 en 1 Fika Volt Aqua",
+    platform: "mercadolibre",
+    category: "hogar",
+    url: "https://meli.la/1GMD27E",
+    image: "https://http2.mlstatic.com/D_NQ_NP_601397-MLA116318339956_092026-O.webp",
+    price: "COP $672.900",
+    originalPrice: "COP $1.499.900",
+    badge: "⚡ Oferta relámpago · 55% OFF",
+    coupon: "",
+    shipping: "gratis",
+    highlight: false,
+    featured: false,
+    active: true,
+    date: "2026-12-04"
+  },
+  {
     id: 134,
     title: "Colchonetas de Espuma para Acampar, Paquete x2",
     platform: "amazon",
