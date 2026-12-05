@@ -27,6 +27,23 @@
 
 var BIBI_LINKS = [
   {
+    id: 151,
+    title: "Maleta de Cabina Totto Rocka 10 kg Carry On, Rosa",
+    platform: "mercadolibre",
+    category: "moda",
+    url: "https://meli.la/2QWK1v6",
+    image: "https://http2.mlstatic.com/D_NQ_NP_847384-MLA114331194175_072026-O.webp",
+    price: "COP $188.993",
+    originalPrice: "COP $269.990",
+    badge: "🏷️ 30% OFF",
+    coupon: "",
+    shipping: "gratis",
+    highlight: false,
+    featured: false,
+    active: true,
+    date: "2026-12-05"
+  },
+  {
     id: 150,
     title: "Portátil Lenovo Slim 3 15\" i5-13420H 8 GB 512 GB Táctil",
     platform: "mercadolibre",
