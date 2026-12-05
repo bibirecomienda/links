@@ -27,6 +27,23 @@
 
 var BIBI_LINKS = [
   {
+    id: 150,
+    title: "Portátil Lenovo Slim 3 15\" i5-13420H 8 GB 512 GB Táctil",
+    platform: "mercadolibre",
+    category: "tecnologia",
+    url: "https://meli.la/2zRuF6j",
+    image: "https://http2.mlstatic.com/D_NQ_NP_892200-MCO121227786795_112026-O.webp",
+    price: "COP $1.982.900",
+    originalPrice: "COP $2.012.900",
+    badge: "🏷️ 32% OFF + cupón",
+    coupon: "Marca el cupón en Mercado Libre y queda en COP $1.982.900 (sin cupón, COP $2.012.900; precio de lista COP $2.999.900) · 12 cuotas de COP $167.742 sin interés",
+    shipping: "gratis",
+    highlight: false,
+    featured: false,
+    active: true,
+    date: "2026-12-05"
+  },
+  {
     id: 149,
     title: "Barril Asador Ahumador InGrill Mini, hasta 15 Personas",
     platform: "mercadolibre",
