@@ -27,6 +27,23 @@
 
 var BIBI_LINKS = [
   {
+    id: 144,
+    title: "Barril 22 Libras Asador y Ahumador con Accesorios, Gris",
+    platform: "mercadolibre",
+    category: "hogar",
+    url: "https://meli.la/2toEBCx",
+    image: "https://http2.mlstatic.com/D_NQ_NP_661864-MCO122101263633_112026-O.webp",
+    price: "COP $359.900",
+    originalPrice: "COP $389.900",
+    badge: "🏷️ Cupón −COP $30.000",
+    coupon: "Marca el cupón en Mercado Libre y queda en COP $359.900 (sin cupón, COP $389.900) · 6 cuotas de COP $64.983 sin interés",
+    shipping: "gratis",
+    highlight: false,
+    featured: false,
+    active: true,
+    date: "2026-12-05"
+  },
+  {
     id: 143,
     title: "Shampoo Garnier Fructis Hair Food Aguacate 300 ml",
     platform: "mercadolibre",
