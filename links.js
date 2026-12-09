@@ -27,6 +27,40 @@
 
 var BIBI_LINKS = [
   {
+    id: 154,
+    title: "Molde de Silicona para Hielo, Regalo de Broma",
+    platform: "amazon",
+    category: "cocina",
+    url: "https://link.amazon/B02nfEHvA",
+    image: "https://m.media-amazon.com/images/I/61lHwR4X+sL._AC_SL1500_.jpg",
+    price: "COP $39.143",
+    originalPrice: "COP $48.938",
+    badge: "🏷️ 20% OFF",
+    coupon: "20% OFF con el cupón CP7TB87S al pagar → queda en COP $39.143",
+    shipping: "gratis",
+    highlight: false,
+    featured: false,
+    active: true,
+    date: "2026-12-09"
+  },
+  {
+    id: 153,
+    title: "Guantes de Invierno sin Dedos con Tapa, Lana, Negro",
+    platform: "amazon",
+    category: "moda",
+    url: "https://link.amazon/B09sbGc2Q",
+    image: "https://m.media-amazon.com/images/I/81p8L9cuVSL._AC_SL1500_.jpg",
+    price: "COP $17.455",
+    originalPrice: "COP $34.911",
+    badge: "🔥 50% OFF",
+    coupon: "50% OFF con el cupón JDPVOQVF al pagar → queda en COP $17.455",
+    shipping: "gratis",
+    highlight: false,
+    featured: false,
+    active: true,
+    date: "2026-12-09"
+  },
+  {
     id: 152,
     title: "Soporte Magnético Magsafe para Celular en el Coche",
     platform: "amazon",
