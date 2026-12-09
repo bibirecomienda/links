@@ -27,6 +27,23 @@
 
 var BIBI_LINKS = [
   {
+    id: 152,
+    title: "Soporte Magnético Magsafe para Celular en el Coche",
+    platform: "amazon",
+    category: "tecnologia",
+    url: "https://link.amazon/B0da1N7am",
+    image: "https://m.media-amazon.com/images/I/81Q8tkh6eEL._AC_SL1500_.jpg",
+    price: "COP $38.444",
+    originalPrice: "COP $76.922",
+    badge: "🔥 50% OFF",
+    coupon: "50% OFF con el código 06B88Y9Y al pagar → queda en COP $38.444",
+    shipping: "gratis",
+    highlight: false,
+    featured: false,
+    active: true,
+    date: "2026-12-09"
+  },
+  {
     id: 151,
     title: "Maleta de Cabina Totto Rocka 10 kg Carry On, Rosa",
     platform: "mercadolibre",
