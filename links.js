@@ -27,6 +27,23 @@
 
 var BIBI_LINKS = [
   {
+    id: 155,
+    title: "Juego de 6 Cuchillos para Carne BRODARK 4.5\"",
+    platform: "amazon",
+    category: "cocina",
+    url: "https://link.amazon/B0fGccOXX",
+    image: "https://m.media-amazon.com/images/I/71M5hhUgfmL._AC_SL1500_.jpg",
+    price: "COP $76.922",
+    originalPrice: "COP $139.887",
+    badge: "🔥 45% OFF",
+    coupon: "Con el cupón 3PMRUR9X al pagar → queda en COP $76.922",
+    shipping: "gratis",
+    highlight: false,
+    featured: false,
+    active: true,
+    date: "2026-12-09"
+  },
+  {
     id: 154,
     title: "Molde de Silicona para Hielo, Regalo de Broma",
     platform: "amazon",
