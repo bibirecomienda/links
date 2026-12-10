@@ -356,15 +356,15 @@ var BIBI_LINKS = [
     category: "tecnologia",
     url: "https://meli.la/2v4FgKi",
     image: "https://http2.mlstatic.com/D_NQ_NP_700049-MCO116949243994_092026-O.webp",
-    price: "COP $1.869.900",
+    price: "COP $1.709.910",
     originalPrice: "COP $3.699.900",
-    badge: "🔥 49% OFF · 12 cuotas sin interés",
-    coupon: "Marca el cupón en Mercado Libre y queda en COP $1.869.900 (sin cupón, COP $1.899.900) · 12 cuotas de COP $158.325 sin interés",
+    badge: "🔥 53% OFF · 12 cuotas sin interés",
+    coupon: "Marca el cupón LG BLACK en Mercado Libre y queda en COP $1.709.910 (sin cupón, COP $1.899.900); con el cupón extra de COP $30.000 queda en COP $1.679.910 · LG BLACK hasta el 31 dic, el extra hasta el 21 dic · 12 cuotas de COP $142.492 sin interés",
     shipping: "gratis",
     highlight: false,
     featured: false,
     active: true,
-    date: "2026-12-04"
+    date: "2026-12-09"
   },
   {
     id: 135,
